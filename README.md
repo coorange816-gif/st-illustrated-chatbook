@@ -150,24 +150,6 @@
 - **不再保留互动美化**：v1.1 的美化 HTML（沙箱 iframe 保留原组件）已移除；状态栏、Tab 组件等的点击交互不会出现在 v1.2 的导出中。导出侧重完整文字与图片。
 - **HTML 表单与脚本**：原文里的 `<script>` 或事件属性会被 DOMPurify 去掉，不会执行；代码块中的 HTML 会按其可见内容排版，勾选「代码块」可整体隐藏。
 
-## 目录结构
-
-```
-st-illustrated-chatbook/
-├─ manifest.json                 SillyTavern 扩展清单
-├─ dist/
-│  ├─ index.js                   打包后的扩展（含 PDF/EPUB/字体库）
-│  ├─ style.css                  阅读器样式
-│  └─ NotoSerifSC-Regular.ttf    PDF 用的静态中文字体
-├─ docs/                         使用截图
-├─ source/                       可读源码与构建脚本（不参与酒馆加载）
-├─ licenses/                     第三方许可证全文
-├─ LICENSE                       MIT
-├─ OFL-NotoSerifSC.txt           Noto Serif SC 的 SIL OFL 1.1
-└─ THIRD_PARTY_NOTICES.md        第三方组件说明
-```
-
-开发时在 `source/` 下运行 `npm install`、`npm run build` 可重建 `dist/`；测试脚本需要本地 Edge 和一个单独的 SillyTavern 测试实例，普通使用不需要它们。
 
 ## 故障排查
 
