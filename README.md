@@ -32,48 +32,7 @@
 - **文字可搜索**：书里的文字是真正的文本，不是整页截图。
 - **导入与隐私**：所有处理都在当前浏览器标签页内完成，不上传聊天内容；导出文件直接下载到本机。
 
-## 安装
-
-### 本机已为你安装
-
-本机的 SillyTavern 已安装到：
-
-`SillyTavern/data/default-user/extensions/st-illustrated-chatbook/`
-
-重新加载酒馆页面，点左下角的**魔法棒 / 扩展菜单**，即可看到「**图文楼层册**」。如果页面已开着，按一次 `F5` 即可。
-
-### 手动安装（其他 SillyTavern）
-
-1. 把 `st-illustrated-chatbook` 整个文件夹放进：
-
-   `SillyTavern/data/<用户名>/extensions/st-illustrated-chatbook/`
-
-   默认用户就是 `data/default-user/extensions/`。也可以把发行 zip 解压到该目录（zip 内顶层目录就是 `st-illustrated-chatbook/`）。
-2. 刷新或重启 SillyTavern。
-3. 在「扩展」里确认没有禁用本扩展；点扩展菜单（魔法棒）→「图文楼层册」。
-
-### 用「安装扩展程序」直接安装（分享给其他人）
-
-SillyTavern 的 **Install Extension / 安装扩展程序** 不是读取 zip，而是让 SillyTavern 服务器执行一次 `git clone`。因此把本扩展放进一个**公开的 Git 仓库**，其他人填仓库 URL 就能直接安装：
-
-1. 在 GitHub（或 GitLab 等）创建一个公开、空的仓库，建议叫 `st-illustrated-chatbook`，默认分支用 `main`。
-2. **仓库根目录必须直接有 `manifest.json`**，同层还要有 `dist/index.js`、`dist/style.css`、`dist/NotoSerifSC-Regular.ttf`。不要把整个 `st-illustrated-chatbook/` 文件夹再套一层上传——那样 `manifest.json` 会跑到子目录里，安装会报找不到 manifest。GitHub 网页上传时，请进入文件夹、全选里面的文件和子文件夹再拖进去。
-3. 上传可选但推荐的 `README.md`、`LICENSE`、`OFL-NotoSerifSC.txt`、`THIRD_PARTY_NOTICES.md`、`docs/`、`source/`；**不要上传 `node_modules`**（本发行目录里本来就没有）。
-4. 仓库主页地址就是分享链接，例如 `https://github.com/<你的用户名>/st-illustrated-chatbook`。
-5. 对方打开 SillyTavern → 「扩展 / Extensions」面板 → 右上角 **Install Extension / 安装扩展程序** → 粘贴上面的仓库主页 URL → 确认第三方扩展警告 → 安装完成后刷新页面。点击扩展菜单（魔法棒）里的「图文楼层册」即可使用。
-6. 安装只会下载这个扩展；对方仍需自行安装**酒馆助手 / JS-Slash-Runner**（必需推荐；没有时会退回直接读聊天数组）。需要智绘姬图片找回时，对方还需要安装智绘姬并已有自己的图片缓存。
-
-用 Git 推送时，在本扩展根目录（含 `manifest.json` 的那一层）执行：
-
-```bash
-git init -b main
-git add .
-git commit -m "Release v1.4.0"
-git remote add origin https://github.com/<你的用户名>/st-illustrated-chatbook.git
-git push -u origin main
-```
-
-之后更新插件时，改 `manifest.json` 的 `version`，在 `source/` 下安装依赖并重新 `npm run build`，把生成的 `dist/` 更新回根目录，提交并推送到同一仓库；其他人可以在扩展管理里点更新来拉取（`manifest.json` 里 `auto_update` 目前为 `false`，不会静默更新）。
+自行安装**酒馆助手 / JS-Slash-Runner**（必需推荐；没有时会退回直接读聊天数组）。需要智绘姬图片找回时，还需要安装智绘姬并已有自己的图片缓存。
 
 环境要求：
 
