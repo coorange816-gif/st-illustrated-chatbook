@@ -1,0 +1,12 @@
+{
+  "display_name": "图文楼层册",
+  "loading_order": 600,
+  "requires": [],
+  "optional": [],
+  "js": "dist/index.js",
+  "css": "dist/style.css",
+  "author": "DeepSeek Harness",
+  "version": "1.4.0",
+  "auto_update": false,
+  "minimum_client_version": "1.13.0"
+}

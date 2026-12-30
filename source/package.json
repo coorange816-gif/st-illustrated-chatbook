@@ -1,0 +1,18 @@
+﻿{
+  "name": "st-illustrated-chatbook-source",
+  "version": "1.4.0",
+  "private": true,
+  "type": "module",
+  "description": "图文楼层册 SillyTavern 扩展源码。",
+  "scripts": {
+    "build": "node tools/build.mjs"
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
+    "fflate": "^0.8.4",
+    "pdf-lib": "^1.17.1"
+  },
+  "devDependencies": {
+    "esbuild-wasm": "^0.28.2"
+  }
+}
